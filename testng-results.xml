@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-04T17:10:20 IST" name="OnlineCampusSuite" finished-at="2026-03-04T17:10:22 IST" duration-ms="2099">
+    <groups>
+    </groups>
+    <test started-at="2026-03-04T17:10:20 IST" name="OnlineCampusTest" finished-at="2026-03-04T17:10:22 IST" duration-ms="2099">
+      <class name="OnlineCampusTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:OnlineCampusTest@1139b2f3]" started-at="2026-03-04T17:10:20 IST" name="setup" finished-at="2026-03-04T17:10:22 IST" duration-ms="1569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyPageLoads()[pri:1, instance:OnlineCampusTest@1139b2f3]" started-at="2026-03-04T17:10:22 IST" name="verifyPageLoads" finished-at="2026-03-04T17:10:22 IST" duration-ms="38" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPageLoads -->
+        <test-method signature="verifyInputFields()[pri:2, instance:OnlineCampusTest@1139b2f3]" started-at="2026-03-04T17:10:22 IST" name="verifyInputFields" finished-at="2026-03-04T17:10:22 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInputFields -->
+        <test-method signature="verifyLoginSubmission()[pri:3, instance:OnlineCampusTest@1139b2f3]" started-at="2026-03-04T17:10:22 IST" name="verifyLoginSubmission" finished-at="2026-03-04T17:10:22 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginSubmission -->
+        <test-method signature="verifyButtonExists()[pri:4, instance:OnlineCampusTest@1139b2f3]" started-at="2026-03-04T17:10:22 IST" name="verifyButtonExists" finished-at="2026-03-04T17:10:22 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyButtonExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:OnlineCampusTest@1139b2f3]" started-at="2026-03-04T17:10:22 IST" name="tearDown" finished-at="2026-03-04T17:10:22 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- OnlineCampusTest -->
+    </test> <!-- OnlineCampusTest -->
+  </suite> <!-- OnlineCampusSuite -->
+</testng-results>
